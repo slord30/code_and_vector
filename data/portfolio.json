@@ -2,174 +2,117 @@
     "projects": [
         {
             "id": 1,
-            "title": "Dental Website",
-            "client": "Lord Family Dentistry",
-            "category": "Web Design",
-            "description": "A sleek, responsive business website with a focus on professional branding and accessibility.",
-            "image": "images/portfolio/lord-family-dentistry.webp"
+            "title": "Outdoor Ad Campaign",
+            "client": "World Health Organization PSA",
+            "category": "Graphic Design",
+            "description": "Two bus shelter ads promoting whole nutrition through bold typography and visual metaphors.",
+            "image": "images/portfolio/psa-health-posters.jpg"
         },
         {
             "id": 2,
-            "title": "Album Cover",
-            "client": "Glenn Miller Band",
-            "category": "Graphic Design",
-            "description": "Vintage-inspired album artwork capturing the timeless style of classic jazz.",
-            "image": "images/portfolio/album-cover.webp"
+            "title": "Dental Website",
+            "client": "Lord Family Dentistry",
+            "category": "Web Design",
+            "description": "Responsive dental website focused on clean branding, patient trust, and accessibility.",
+            "image": "images/portfolio/lord-family-dentistry.webp"
         },
         {
             "id": 3,
-            "title": "Food Logo",
-            "client": "Aunt Misty's",
-            "category": "Web Design",
-            "description": "A warm, nostalgic logo designed to reflect homemade quality and comfort.",
-            "image": "images/portfolio/aunt-misty.webp"
-        },
-        {
-            "id": 4,
-            "title": "Business Logo",
-            "client": "DX Data Exchange",
-            "category": "Graphic Design",
-            "description": "A clean, modern logo emphasizing innovation, connectivity, and technology.",
-            "image": "images/portfolio/data-exchange-logo.webp"
-        },
-        {
-            "id": 5,
-            "title": "Poster Design",
-            "client": "Public Theatre",
-            "category": "Graphic Design",
-            "description": "A bold, dramatic poster layout capturing the emotion and energy of the performance.",
-            "image": "images/portfolio/romeo-juliet.webp"
-        },
-        {
-            "id": 6,
-            "title": "T-shirt Design",
-            "client": "College Park Ward",
-            "category": "Graphic Design",
-            "description": "A playful and faith-centered design created for a community event shirt.",
-            "image": "images/portfolio/sailboat-tshirt.webp"
-        },
-        {
-            "id": 7,
-            "title": "Business Logo",
-            "client": "Creative Arts Academy",
-            "category": "Graphic Design",
-            "description": "A vibrant and artistic logo symbolizing creativity and growth in education.",
-            "image": "images/portfolio/creative-arts-logo.webp"
-        },
-        {
-            "id": 8,
-            "title": "Business Logo",
-            "client": "Lakeview Dezigns",
-            "category": "Graphic Design",
-            "description": "A clean, professional logo designed to convey creativity and modern aesthetics.",
-            "image": "images/portfolio/lakeview-logo.webp"
-        },
-        {
-            "id": 9,
-            "title": "Poster Design",
-            "client": "Public Theatre",
-            "category": "Graphic Design",
-            "description": "An expressive poster design showcasing bold color and visual storytelling.",
-            "image": "images/portfolio/romeo-juliet-poster.webp"
-        },
-        {
-            "id": 10,
-            "title": "Business Logo",
-            "client": "Stargaze Dome",
-            "category": "Brand Identity",
-            "description": "A sleek, celestial-themed logo designed to reflect curiosity and exploration.",
-            "image": "images/portfolio/stargaze-logo.webp"
-        },
-        {
-            "id": 11,
-            "title": "Food Logo",
-            "client": "Cocinando Rico",
-            "category": "UI/UX Design",
-            "description": "A lively and flavorful brand identity inspired by authentic Latin cuisine.",
-            "image": "images/portfolio/cocinando-rico-logo.webp"
-        },
-        {
-            "id": 12,
-            "title": "Graphics",
-            "client": "Cityscape",
-            "category": "Graphic Design",
-            "description": "Modern urban-inspired illustrations created for print and digital campaigns.",
-            "image": "images/portfolio/cityscape.webp"
-        },
-        {
-            "id": 13,
             "title": "Business Website",
             "client": "DX Data Exchange",
             "category": "Web Design",
-            "description": "A modern, responsive business website focused on clarity, usability, and trust.",
+            "description": "Modern corporate website built for clarity, usability, and strong visual hierarchy.",
             "image": "images/portfolio/data-exchange.webp"
         },
         {
-            "id": 14,
-            "title": "Pin Design",
-            "client": "Collectors Piin",
-            "category": "Graphic Design",
-            "description": "A detailed enamel pin design highlighting creativity and collectible artistry.",
-            "image": "images/portfolio/pin-card.webp"
-        },
-        {
-            "id": 15,
+            "id": 4,
             "title": "Business Website",
             "client": "City of Conroe Commerce",
             "category": "Web Development",
-            "description": "A dynamic municipal website designed for accessibility and community engagement.",
+            "description": "A dynamic municipal website designed for accessibility and local community engagement.",
             "image": "images/portfolio/commerce-site.webp"
         },
         {
-            "id": 16,
-            "title": "School Logo",
-            "client": "Traditions School",
+            "id": 5,
+            "title": "Editorial Booklet",
+            "client": "Love All, Love Each",
             "category": "Graphic Design",
-            "description": "A professional school logo emphasizing tradition, excellence, and learning.",
-            "image": "images/portfolio/traditions-logo.webp"
+            "description": "Print booklet featuring custom typography, pull quotes, and balanced editorial spreads.",
+            "image": "images/portfolio/booklet.JPG"
         },
         {
-            "id": 17,
-            "title": "Playing Cards Design",
-            "client": "Playing Cards",
+            "id": 6,
+            "title": "Business Card Design",
+            "client": "Sarah Lord Graphic Designer",
             "category": "Graphic Design",
-            "description": "An elegant and creative deck design showcasing intricate patterns and style.",
-            "image": "images/portfolio/playing-card.webp"
+            "description": "Geometric double sided business card showcasing personal branding and custom monograms.",
+            "image": "images/portfolio/business-cards.jpg"
         },
         {
-            "id": 18,
-            "title": "Business Logo",
+            "id": 7,
+            "title": "Creative Strategy Posters",
+            "category": "Graphic Design",
+            "description": "Outdoor display series transforming one everyday object into imaginative advertising visuals.",
+            "image": "images/portfolio/creative-strategy-poster.jpg"
+        },
+        {
+            "id": 8,
+            "title": "Creative Strategy Composite",
+            "client": "Advertising Concept Campaign",
+            "category": "Graphic Design",
+            "description": "Photo composite blending wildlife photography with a weathered ruler texture for a concept print.",
+            "image": "images/portfolio/creative-strategy-poster2.jpg"
+        },
+        {
+            "id": 9,
+            "title": "Typography Poster",
+            "client": "Bembo Type Specimen",
+            "category": "Graphic Design",
+            "description": "Specimen poster showcasing the history, weights, and classic proportions of the Bembo typeface.",
+            "image": "images/portfolio/typography-poster.jpg"
+        },
+        {
+            "id": 10,
+            "title": "Poster Design",
+            "client": "Public Theatre",
+            "category": "Graphic Design",
+            "description": "Dramatic theatre poster layout capturing the emotion and energy of the stage production.",
+            "image": "images/portfolio/romeo-juliet.webp"
+        },
+        {
+            "id": 11,
+            "title": "Poster Design",
+            "client": "Public Theatre",
+            "category": "Graphic Design",
+            "description": "Expressive promotional poster highlighting bold color contrast and visual storytelling.",
+            "image": "images/portfolio/romeo-juliet-poster.webp"
+        },
+        {
+            "id": 12,
+            "title": "Book Cover Design",
+            "client": "Pride and Prejudice",
+            "category": "Graphic Design",
+            "description": "Classic novel cover featuring layered handwritten letters inside a custom silhouette cutout.",
+            "image": "images/portfolio/book-cover-handmade.jpg"
+        },
+        {
+            "id": 13,
+            "title": "Book Cover Design",
+            "client": "Pride and Prejudice",
+            "category": "Graphic Design",
+            "description": "Modern split tone book cover pairing bold serif typography with subtle border details.",
+            "image": "images/portfolio/book-cover-typography.jpg"
+        },
+        {
+            "id": 14,
+            "title": "Brand Identity Design",
             "client": "Stargaze Dome",
             "category": "Graphic Design",
-            "description": "A refined logo system designed to unify the brand across digital and print platforms.",
+            "description": "Refined logo system designed to keep branding consistent across digital and print platforms.",
             "image": "images/portfolio/stargaze-dome-logo.webp"
         },
         {
-            "id": 19,
-            "title": "Graphics",
-            "client": "Halloween Background",
-            "category": "Graphic Design",
-            "description": "A festive Halloween illustration featuring detailed artwork and atmosphere.",
-            "image": "images/portfolio/halloween.webp"
-        },
-        {
-            "id": 20,
-            "title": "Business Logo",
-            "client": "Bitcoin",
-            "category": "Graphic Design",
-            "description": "A modern and minimalist logo capturing innovation and digital finance identity.",
-            "image": "images/portfolio/bitcoin-logo.webp"
-        },
-        {
-            "id": 22,
-            "title": "Business Logo",
-            "client": "Walk",
-            "category": "Graphic Design",
-            "description": "A rustic, outdoor-inspired logo featuring textured mountains and a directional arrow path.",
-            "image": "images/portfolio/camp-logo.webp"
-        },
-        {
-            "id": 23,
+            "id": 15,
             "title": "Business Logo",
             "client": "Lord Family Dentistry",
             "category": "Graphic Design",
@@ -177,37 +120,156 @@
             "image": "images/portfolio/LFD-logo.webp"
         },
         {
-            "id": 24,
-            "title": "T-shirt Design",
+            "id": 16,
+            "title": "Business Logo",
+            "client": "DX Data Exchange",
+            "category": "Graphic Design",
+            "description": "Clean corporate logo emphasizing innovation, connectivity, and modern technology.",
+            "image": "images/portfolio/data-exchange-logo.webp"
+        },
+        {
+            "id": 17,
+            "title": "Business Logo",
+            "client": "Cocinando Rico",
+            "category": "Graphic Design",
+            "description": "A lively and flavorful brand identity inspired by authentic Latin cuisine.",
+            "image": "images/portfolio/cocinando-rico-logo.webp"
+        },
+        {
+            "id": 18,
+            "title": "Business Logo",
+            "client": "Aunt Misty's",
+            "category": "Graphic Design",
+            "description": "A warm, nostalgic logo designed to reflect homemade quality and comfort.",
+            "image": "images/portfolio/aunt-misty.webp"
+        },
+        {
+            "id": 19,
+            "title": "Business Logo",
+            "client": "Creative Arts Academy",
+            "category": "Graphic Design",
+            "description": "A vibrant and artistic logo symbolizing creativity and growth in education.",
+            "image": "images/portfolio/creative-arts-logo.webp"
+        },
+        {
+            "id": 20,
+            "title": "Business Logo",
+            "client": "Traditions School",
+            "category": "Graphic Design",
+            "description": "Classic school emblem emphasizing tradition, excellence, and learning.",
+            "image": "images/portfolio/traditions-logo.webp"
+        },
+        {
+            "id": 21,
+            "title": "Business Logo",
+            "client": "Lakeview Dezigns",
+            "category": "Graphic Design",
+            "description": "Clean, professional brand mark created to convey modern design aesthetics.",
+            "image": "images/portfolio/lakeview-logo.webp"
+        },
+        {
+            "id": 22,
+            "title": "Event Shirt Design",
             "client": "College Park Ward",
             "category": "Graphic Design",
-            "description": "A bright, retro-themed graphics layout featuring a sun and rainbow for a Girls Camp event.",
+            "description": "Playful nautical illustration created for a local community event shirt.",
+            "image": "images/portfolio/sailboat-tshirt.webp"
+        },
+        {
+            "id": 23,
+            "title": "Event Shirt Design",
+            "client": "College Park Ward",
+            "category": "Graphic Design",
+            "description": "Bright retro graphic layout featuring a sun and rainbow for a youth camp shirt.",
             "image": "images/portfolio/gc-logo.webp"
         },
         {
-            "id": 25,
-            "title": "Poster Design",
+            "id": 24,
+            "title": "Event Shirt Design",
             "client": "College Park Ward",
             "category": "Graphic Design",
-            "description": "An inspirational graphics layout featuring stylized sailboats and a quote by Thomas S. Monson.",
-            "image": "images/portfolio/sailboats-logo.webp"
-        },
-        {
-            "id": 26,
-            "title": "T-shirt Design",
-            "client": "The Woodlands Ward",
-            "category": "Graphic Design",
-            "description": "A delicate, nature-inspired badge illustration featuring illustrated wildflowers for a Young Women's camp event.",
+            "description": "Delicate badge illustration featuring wildflowers for a community camp event.",
             "image": "images/portfolio/shirt-graphic.webp"
         },
         {
+            "id": 25,
+            "title": "Enamel Pin Design",
+            "client": "Collectors Pin",
+            "category": "Graphic Design",
+            "description": "Detailed collectible pin artwork prepared for physical merchandise production.",
+            "image": "images/portfolio/pin-card.webp"
+        },
+        {
+            "id": 26,
+            "title": "Album Cover",
+            "client": "Glenn Miller Band",
+            "category": "Graphic Design",
+            "description": "Vintage-inspired album artwork capturing the timeless style of classic jazz.",
+            "image": "images/portfolio/album-cover.webp"
+        },
+        {
             "id": 27,
-            "title": "Shirt Logo",
+            "title": "Playing Cards Design",
+            "client": "Playing Cards",
+            "category": "Graphic Design",
+            "description": " Custom deck design showcasing intricate vector patterns and print layout precision.",
+            "image": "images/portfolio/playing-card.webp"
+        },
+        {
+            "id": 28,
+            "title": "Vector Illustration",
+            "client": "Cityscape",
+            "category": "Graphic Design",
+            "description": "Modern urban-inspired illustrations created for print and digital campaigns.",
+            "image": "images/portfolio/cityscape.webp"
+        },
+        {
+            "id": 29,
+            "title": "Business Logo",
+            "client": "Walk",
+            "category": "Graphic Design",
+            "description": "Outdoor inspired logo featuring textured mountains and a directional arrow path.",
+            "image": "images/portfolio/camp-logo.webp"
+        },
+        {
+            "id": 30,
+            "title": "Event Shirt Design",
             "client": "College Park Ward",
             "category": "Graphic Design",
-            "description": "A minimalist, faith-based graphic layout featuring a bold sun bursting around text and a scripture citation.",
+            "description": "Inspirational event layout pairing stylized sailboats with classic quote typography.",
+            "image": "images/portfolio/sailboats-logo.webp"
+        },
+        {
+            "id": 31,
+            "title": "Event Shirt Design",
+            "client": "College Park Ward",
+            "category": "Graphic Design",
+            "description": "Minimalist graphic layout featuring a bold sunburst framing clean typography.",
             "image": "images/portfolio/sun-logo.webp"
+        },
+        {
+            "id": 32,
+            "title": "Seasonal Illustration",
+            "client": "Halloween Background",
+            "category": "Graphic Design",
+            "description": "A festive Halloween illustration featuring detailed artwork and atmosphere.",
+            "image": "images/portfolio/halloween.webp"
+        },
+        {
+            "id": 32,
+            "title": "Business Logo",
+            "client": "Bitcoin",
+            "category": "Graphic Design",
+            "description": "Minimalist icon design capturing digital finance and modern technology.",
+            "image": "images/portfolio/bitcoin-logo.webp"
+        },        
+        {
+            "id": 10,
+            "title": "Business Logo",
+            "client": "Stargaze Dome",
+            "category": "Brand Identity",
+            "description": "A sleek, celestial-themed logo designed to reflect curiosity and exploration.",
+            "image": "images/portfolio/stargaze-logo.webp"
         }
-
     ]
 }
